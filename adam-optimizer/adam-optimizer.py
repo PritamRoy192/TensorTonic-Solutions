@@ -14,10 +14,10 @@ def adam_step(
     """
     Returns (param_new, m_new, v_new) as NumPy arrays.
     """
-    param = np.asarray(param, dtype= float)
-    grad = np.asarray(grad, dtype = float)
-    m= np.asarray(m, dtype = float)
-    v = np.asarray(v , dtype= float)
+    param=np.asarray(param, dtype=float)
+    grad=np.asarray(grad, dtype=float)
+    m=np.asarray(m,dtype=float)
+    v = np.asarray(v,dtype=float)
     m_new = beta1*m +(1.0 - beta1)*grad
     v_new = beta2*v +(1.0 - beta2)*(grad**2)
     m_hat = m_new/(1.0 - beta1**t)

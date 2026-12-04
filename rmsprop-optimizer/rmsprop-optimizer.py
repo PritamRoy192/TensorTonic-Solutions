@@ -20,5 +20,5 @@ def rmsprop_step(
 
     w_new = w-((lr)/(np.sqrt(s_new+eps)))*g
 
-    return (w_new,s_new)
+    return (w_new.tolist(),s_new.tolist())
     
